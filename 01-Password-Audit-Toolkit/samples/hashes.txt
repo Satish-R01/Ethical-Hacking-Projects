@@ -1,0 +1,14 @@
+# Sample password hashes for the lab. Format: user:hash:algorithm
+# These are made-up accounts. Lab use only.
+alice:2ac9cb7dc02b3c0083eb70898e549b63:md5
+bob:f865b53623b121fd34ee5426c792e5c33af8c227:sha1
+carol:7e19e31ae82d749034fc921f777f717ba5b57c6add9add889eb536ac6effcde0:sha256
+dave:5f695056521900e992a6366aabb446a3:ntlm
+eve:8621ffdbc5698829397d97767ac13db3:md5
+frank:b1b3773a05c0ed0176787a4f1574ff0075f7521e:sha1
+grace:2435da6f7275250b35a7fef1c8022f2b4d0c2472950bdd350efca974fcc844bd:sha256
+heidi:f6bca54ae53b1e1d57a20a6cebd7a99e:md5
+ivan:becedb42ec3c5c7f965255338be4453c:ntlm
+judy:2ac9cb7dc02b3c0083eb70898e549b63:md5
+mallory:349b7f225aecaf7364dd0540213b94e94d35d2cbce72d23f07af0a94c5f8beb1:sha256
+niaj:e8b75774a2a4bd06097a2bd9ea302c4713135ae8c3b3b58f41efbc93259525566fb4eb8ed0895f9232c1e29cf27b247060a1da550b5bc23f158efd2a94a75721:sha512

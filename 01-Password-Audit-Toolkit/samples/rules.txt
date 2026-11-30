@@ -1,0 +1,14 @@
+# word mangling rules, one per line. See pwaudit/rules.py for the commands.
+:
+c
+u
+$1
+$1$2$3
+c$1
+c$!
+$2$0$2$4
+c$2$0$2$5
+$!
+^!
+d
+r

@@ -1,0 +1,6 @@
+# Password policy and paths used by the audit.
+# Lab use only. Change the policy numbers to match the org you are testing.
+min_length: 12      # passwords shorter than this are flagged
+min_classes: 3      # need at least this many of lower/upper/digit/symbol
+wordlist: samples/wordlist.txt
+rules: samples/rules.txt
