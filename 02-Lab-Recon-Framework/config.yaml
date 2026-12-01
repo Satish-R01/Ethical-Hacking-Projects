@@ -1,0 +1,26 @@
+# Lab Recon Framework settings
+lab:
+  host: 127.0.0.1
+  # fixed ports so the sample output is the same every time
+  services:
+    ftp: 12121
+    ssh: 12222
+    telnet: 12323
+    smtp: 12525
+    http: 12080
+    mysql: 13306
+    redis: 16379
+
+scan:
+  # scan range, comma separated ports and ranges
+  ports: "12000-13400,16000-16500"
+  timeout: 0.4
+  threads: 100
+  banner_wait: 0.8
+
+cve_file: samples/cve_sample.json
+
+# services that should not be exposed in plain text
+risky_services:
+  - telnet
+  - ftp

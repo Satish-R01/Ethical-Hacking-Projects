@@ -7,3 +7,4 @@ on systems you own or have permission to test.
 | No. | Project | What it does | CEH module |
 |---|---|---|---|
 | 01 | [Password Audit Toolkit](./01-Password-Audit-Toolkit) | Cracks sample password hashes with a wordlist and rules, then reports weak algorithms, reused and weak passwords | Module 06 - System Hacking |
+| 02 | [Lab Recon Framework](./02-Lab-Recon-Framework) | Scans a local fake lab, grabs banners, matches versions to CVEs and runs enumeration checks | Module 03 - Scanning Networks, Module 04 - Enumeration |

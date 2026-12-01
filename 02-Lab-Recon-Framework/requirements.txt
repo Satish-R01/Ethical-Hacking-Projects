@@ -1,0 +1,8 @@
+# The scanner itself only uses the Python standard library.
+# PyYAML is for config.yaml, pytest is for the tests.
+PyYAML>=6.0
+pytest>=7.0
+# used only to render the screenshots in docs/, not needed to run the tool:
+weasyprint==70.0
+matplotlib>=3.5
+Pillow>=9.0
