@@ -1,0 +1,59 @@
+# Settings for the cleartext credential sniffer.
+ports:                     # server port -> parser
+  21: ftp
+  23: telnet
+  25: smtp
+  587: smtp
+  80: http
+  8080: http
+  110: pop3
+  143: imap
+  161: snmp
+
+privileged_users: [root, admin, administrator, sa, cisco, private]
+default_communities: [public, private, community, cisco]
+
+bruteforce:
+  failures: 5              # failed logins from one client to one service
+
+mask_secrets: true         # show only first char + length, use --show-secrets in the lab to see all
+
+weights:                   # points per finding for the host risk score (capped at 100)
+  valid: 30
+  unknown: 12
+  failed: 5
+  privileged_bonus: 25
+  reuse_bonus: 20
+  bruteforce_bonus: 25
+
+severity:                  # score of one finding -> severity
+  Critical: 50
+  High: 30
+  Medium: 12
+  Low: 1
+
+mitre:
+  sniffing: {id: T1040, name: Network Sniffing}
+  valid_account: {id: T1078, name: Valid Accounts}
+  bruteforce: {id: T1110.001, name: "Brute Force: Password Guessing"}
+  reuse: {id: T1110.004, name: "Brute Force: Credential Stuffing"}
+  snmp: {id: T1602.001, name: "Data from Configuration Repository: SNMP (MIB Dump)"}
+  cookie: {id: T1539, name: Steal Web Session Cookie}
+
+ceh:
+  default: "Module 08 - Sniffing"
+  reuse: "Module 06 - System Hacking"
+  bruteforce: "Module 06 - System Hacking"
+  snmp: "Module 04 - Enumeration"
+  cookie: "Module 11 - Session Hijacking"
+
+fixes:
+  FTP: Use SFTP or FTPS and turn off plain FTP.
+  Telnet: Turn off telnet and use SSH with keys.
+  SMTP: Allow AUTH only after STARTTLS, or use port 465/587 with TLS.
+  POP3: Use POP3S (995) only.
+  IMAP: Use IMAPS (993) only.
+  HTTP Basic: Serve the site only over HTTPS and add HSTS.
+  HTTP Form: Serve the login page and the form target only over HTTPS and add HSTS.
+  HTTP Cookie: Set the Secure, HttpOnly and SameSite flags on session cookies and use HTTPS.
+  SNMP: Use SNMPv3 with authPriv, remove public/private communities and limit 161/udp by ACL.

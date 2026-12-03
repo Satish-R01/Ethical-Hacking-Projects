@@ -1,0 +1,4 @@
+# The sniffer itself only uses the Python standard library (it has its own pcap reader).
+# PyYAML is for config.yaml, pytest is for the tests.
+PyYAML>=6.0
+pytest>=7.0
