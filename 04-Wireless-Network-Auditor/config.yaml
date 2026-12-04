@@ -1,0 +1,26 @@
+# Wireless Network Auditor settings (offline, reads saved scan files only)
+corporate_ssids: [LabCorp-Staff, LabCorp-Guest]
+approved_aps:             # BSSIDs the lab owner installed
+  "02:AA:00:00:00:01": LabCorp-Staff
+  "02:AA:00:00:00:02": LabCorp-Staff
+  "02:AA:00:00:00:03": LabCorp-Guest
+deauth_threshold: 30      # deauth frames to one BSSID in one capture window
+weak_signal_dbm: -80
+open_probe_names: [FreeWiFi, Airport_Free, attwifi]   # names clients probe that anyone can fake (karma risk)
+points:
+  critical: 30
+  high: 20
+  medium: 10
+  low: 4
+ceh_module: "Module 11 - Hacking Wireless Networks"
+rules:
+  wep:          {sev: critical, title: "WEP encryption (crackable in minutes)", fix: "Move to WPA2-AES or WPA3."}
+  open_network: {sev: high,     title: "Open network, no encryption", fix: "Use WPA2/WPA3, or a captive portal with client isolation for guests."}
+  tkip:         {sev: high,     title: "WPA with TKIP cipher", fix: "Use CCMP (AES) only."}
+  wps_enabled:  {sev: high,     title: "WPS PIN enabled", fix: "Turn WPS off, PIN brute force is practical."}
+  wpa2_psk_corp: {sev: medium,   title: "Corporate SSID uses a shared PSK", fix: "Use WPA2/WPA3-Enterprise (802.1X)."}
+  rogue_ap:     {sev: critical, title: "Unapproved AP broadcasting a corporate SSID", fix: "Locate it by signal strength and remove it, block its BSSID on the WIPS."}
+  evil_twin:    {sev: critical, title: "Possible evil twin (same SSID, weaker security)", fix: "Locate the AP, enable 802.11w and certificate checks on clients."}
+  hidden_ssid:  {sev: low,      title: "Hidden SSID (name leaks in client probes)", fix: "Hiding the name is not security, use strong auth."}
+  deauth_flood: {sev: high,     title: "Deauthentication flood", fix: "Enable 802.11w (PMF) and check who is nearby."}
+  probe_leak:   {sev: medium,   title: "Client probes for remembered or open networks", fix: "Turn off auto-join for open networks."}

@@ -1,0 +1,18 @@
+BSSID, channel, Privacy, Cipher, Authentication, Power, # beacons, ESSID, WPS
+02:AA:00:00:00:01, 1, WPA2, CCMP, PSK, -45, 554, LabCorp-Staff, No
+02:AA:00:00:00:02, 6, WPA2, CCMP, PSK, -58, 707, LabCorp-Staff, No
+02:AA:00:00:00:03, 11, WPA2, CCMP, PSK, -52, 462, LabCorp-Guest, Yes
+02:BB:00:00:00:10, 6, OPN, , , -38, 353, LabCorp-Staff, No
+02:BB:00:00:00:11, 11, WPA2, CCMP, PSK, -71, 221, LabCorp-Guest, No
+02:CC:00:00:00:20, 3, WEP, WEP, , -66, 270, OldPrinter, No
+02:CC:00:00:00:21, 9, WPA, TKIP, PSK, -74, 772, HomeOffice-7, No
+02:CC:00:00:00:22, 4, WPA2, CCMP, PSK, -69, 86, , No
+02:CC:00:00:00:23, 1, OPN, , , -82, 426, FreeWiFi, No
+
+Station MAC, Power, BSSID, Probed ESSIDs
+AA:10:00:00:00:01, -50, 02:AA:00:00:00:01, 
+AA:10:00:00:00:02, -60, 02:AA:00:00:00:02, LabCorp-Staff
+AA:10:00:00:00:03, -40, 02:BB:00:00:00:10, LabCorp-Staff
+AA:10:00:00:00:04, -77, (not associated), FreeWiFi|Airport_Free|HomeOffice-7
+AA:10:00:00:00:05, -65, 02:CC:00:00:00:22, CorpBackhaul-Secure
+AA:10:00:00:00:06, -70, 02:CC:00:00:00:20, 
