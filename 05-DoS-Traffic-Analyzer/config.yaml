@@ -1,0 +1,28 @@
+# DoS Traffic Analyzer settings (offline, reads saved flow CSV only)
+window_seconds: 60
+protected_hosts: {10.0.0.10: web-front, 10.0.0.20: dns-resolver, 10.0.0.30: api-gateway, 10.0.0.40: mail}
+syn_flood:
+  min_syn_flows: 200       # SYN-only flows to one host:port in one window
+  max_completion: 0.2      # share of flows that finished a handshake
+amplification:
+  reflector_ports: {53: DNS, 123: NTP, 11211: Memcached, 1900: SSDP, 389: CLDAP}
+  min_reflectors: 8        # distinct source IPs sending big UDP replies to one victim
+  min_bytes_per_pkt: 400
+http_flood:
+  min_requests: 500        # completed web flows to one host in one window
+  min_sources: 30
+slowloris:
+  min_conns: 40            # long, tiny connections from one source
+  min_duration: 60
+  max_bytes: 600
+icmp_flood:
+  min_pkts: 5000
+severity_points: {low: 10, medium: 20, high: 35, critical: 50}
+distributed_bonus: 15      # attack came from 50+ sources
+mitigations:
+  syn_flood: "Enable SYN cookies, rate limit SYN per source, upstream scrubbing."
+  amplification: "Ask upstream to filter UDP replies from reflector ports, enable BCP38 at the edge."
+  http_flood: "Put a WAF/CDN with rate limiting and bot challenge in front, cache static pages."
+  slowloris: "Set short header/body timeouts, limit connections per IP, use a reverse proxy."
+  icmp_flood: "Rate limit ICMP at the edge, drop echo requests from outside."
+ceh_module: "Module 10 - Denial-of-Service"
