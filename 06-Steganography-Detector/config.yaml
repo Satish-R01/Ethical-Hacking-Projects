@@ -1,0 +1,26 @@
+# Steganography Detector settings (sample files only)
+block_samples: 4096          # chi-square block size in colour samples
+embed_p_threshold: 0.90      # Westfeld p value above this = pairs look "equalised" = embedded
+min_stego_blocks: 2          # blocks needed before we call it
+printable_ratio: 0.90        # first LSB bytes mostly printable text = hidden message
+lab_magic: "LAB1"            # header used by this repo's own lab embed tool
+risky_signatures:            # magic bytes found after the image end marker
+  zip: "504b0304"
+  rar: "526172211a07"
+  gzip: "1f8b08"
+  pdf: "25504446"
+  exe_mz: "4d5a"
+  elf: "7f454c46"
+  png: "89504e47"
+trailer_min_bytes: 16
+text_ext: [".txt", ".md"]
+zero_width: ["\u200b", "\u200c", "\u200d", "\u2060", "\ufeff"]
+points: {trailer: 40, signature: 25, lsb_chi: 45, lsb_text: 60, odd_chunk: 35, text_stego: 40, crc_bad: 10}
+mapping:
+  trailer:    {ceh: "Module 06 - Steganography", mitre: "T1027.003"}
+  signature:  {ceh: "Module 06 - Steganography", mitre: "T1027.003"}
+  lsb_chi:    {ceh: "Module 06 - Steganography", mitre: "T1027.003"}
+  lsb_text:   {ceh: "Module 06 - Steganography", mitre: "T1027.003"}
+  odd_chunk:  {ceh: "Module 06 - Steganography", mitre: "T1027.003"}
+  text_stego: {ceh: "Module 06 - Steganography (whitespace)", mitre: "T1027.003"}
+  crc_bad:    {ceh: "Module 06 - Steganography", mitre: "T1027"}
