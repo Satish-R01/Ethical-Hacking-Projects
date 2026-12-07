@@ -1,0 +1,20 @@
+# Social engineering campaign analyzer - lab sample settings. Use only on your own simulation exports.
+points: {opened: 2, clicked: 10, submitted: 22, reported: -12}
+repeat_multiplier: 1.5          # each extra campaign failed by the same person
+level_weight: {staff: 1.0, finance: 1.3, exec: 1.5, it_admin: 1.5}
+risk_levels: {critical: 90, high: 60, medium: 30}   # score thresholds
+fast_click_seconds: 30          # clicking within this many seconds = reflex click
+dept_alert_click_rate: 0.30
+org_alert_click_rate: 0.25
+ceh_mapping:                    # CEH Module 09 Social Engineering + MITRE ATT&CK
+  link:       {ceh: "Phishing (computer based)",             mitre: "T1566.002"}
+  attachment: {ceh: "Phishing with malicious attachment",     mitre: "T1566.001"}
+  voice:      {ceh: "Vishing (human based, impersonation)",   mitre: "T1566.004"}
+  sms:        {ceh: "Smishing",                               mitre: "T1566.002"}
+  spear:      {ceh: "Spear phishing (targeted, personalised)", mitre: "T1566"}
+trigger_advice:
+  urgency:   "Teach: real IT never forces action in minutes. Slow down and verify through another channel."
+  authority: "Teach: callback rule. Confirm any money or password request from 'the boss' or 'helpdesk' on a known number."
+  curiosity: "Teach: unexpected parcels and shared files. Open the vendor site yourself, never the link."
+  reward:    "Teach: bonus and prize mails with attachments are classic bait. HR never sends lists by mail."
+  fear:      "Teach: banks do not threaten by SMS. Call the number on your card."
