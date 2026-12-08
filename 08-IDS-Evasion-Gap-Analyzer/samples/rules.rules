@@ -1,0 +1,7 @@
+alert tcp any any -> any 80 (msg:"Path traversal /etc/passwd"; content:"/etc/passwd"; sid:1000001;)
+alert tcp any any -> any 80 (msg:"SQLi union select"; content:"union select"; nocase; sid:1000002;)
+alert tcp any any -> any 80 (msg:"XSS script tag"; content:"<script"; nocase; sid:1000003;)
+alert tcp any any -> any 80 (msg:"Command injection cat"; content:"; cat /"; sid:1000004;)
+alert tcp any any -> any 80 (msg:"Directory traversal dotdot"; content:"../"; sid:1000005;)
+alert tcp any any -> any 80 (msg:"SQLi or 1=1"; content:"or 1=1"; nocase; sid:1000006;)
+alert tcp any any -> any 80 (msg:"Shellshock marker"; content:"() { :;}"; sid:1000007;)

@@ -1,0 +1,8 @@
+# Sensor model for the lab. Change these to see how the same rules behave differently.
+sensor:
+  url_decode_passes: 1      # how many times the sensor URL-decodes before matching (0, 1 or 2)
+  strip_sql_comments: false # remove /**/ before matching
+  collapse_slashes: false   # turn // and /./ into /
+  honor_nocase: true
+  reassemble_stream: false  # match across TCP segments (false = per packet)
+severity_points: {high: 15, medium: 8, low: 3}
