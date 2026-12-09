@@ -1,0 +1,22 @@
+# Lab sample values. Kernel ranges are simplified for teaching, check vendor advisories for real work.
+# Binaries that give a root shell or file access when run with elevated rights (idea from public GTFOBins, described not scripted).
+gtfo_bins:
+  find: "runs commands through -exec"
+  vim: "shell escape from the editor"
+  python3: "starts any program from a script"
+  perl: "starts any program from a script"
+  nmap: "old interactive mode runs shell"
+  less: "shell escape from the pager"
+  awk: "system() call"
+  env: "runs any program"
+  cp: "can overwrite root-owned files"
+  tar: "checkpoint action runs commands"
+  bash: "is already a shell"
+  tee: "can write to root-owned files"
+standard_suid: [passwd, sudo, su, mount, umount, ping, chsh, chfn, newgrp, gpasswd, pkexec, fusermount3]
+dangerous_caps: [cap_setuid, cap_dac_override, cap_sys_admin, cap_sys_ptrace, cap_dac_read_search]
+kernel_ranges:
+  - {name: "Dirty COW (CVE-2016-5195)", min: "2.6.22", fixed: "4.8.3", technique: T1068}
+  - {name: "Dirty Pipe (CVE-2022-0847)", min: "5.8", fixed: "5.16.11", technique: T1068}
+effort_points: {low: 1.0, medium: 0.6, high: 0.3}
+impact_points: {root: 50, file_write: 40, read_secrets: 25}

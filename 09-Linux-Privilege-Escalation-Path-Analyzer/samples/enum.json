@@ -1,0 +1,144 @@
+{
+ "note": "fake lab enumeration data, no real systems",
+ "hosts": [
+  {
+   "host": "lab-web01",
+   "user": "www-data",
+   "kernel": "5.4.0",
+   "groups": [
+    "www-data"
+   ],
+   "suid": [
+    "/usr/bin/passwd",
+    "/usr/bin/sudo",
+    "/usr/bin/find",
+    "/usr/bin/mount"
+   ],
+   "sudo": [
+    "(root) NOPASSWD: /usr/bin/vim /etc/nginx/nginx.conf",
+    "(root) /usr/bin/systemctl status nginx"
+   ],
+   "capabilities": [
+    "/usr/bin/python3.8 = cap_setuid+ep"
+   ],
+   "cron": [
+    {
+     "file": "/etc/cron.d/backup",
+     "runs_as": "root",
+     "script": "/opt/backup/run.sh",
+     "script_mode": "-rwxrwxrwx",
+     "script_owner": "deploy"
+    }
+   ],
+   "writable_path_dirs": [],
+   "files": {
+    "/etc/passwd": "-rw-r--r--",
+    "/etc/shadow": "-rw-r-----"
+   },
+   "history_hints": [
+    "mysql -u root -pLAB_FAKE_PASSWORD_1"
+   ],
+   "nfs_exports": []
+  },
+  {
+   "host": "lab-dev02",
+   "user": "student",
+   "kernel": "5.10.50",
+   "groups": [
+    "student",
+    "docker"
+   ],
+   "suid": [
+    "/usr/bin/passwd",
+    "/usr/bin/sudo",
+    "/usr/bin/su"
+   ],
+   "sudo": [
+    "(ALL) ALL"
+   ],
+   "capabilities": [],
+   "cron": [],
+   "writable_path_dirs": [
+    "/usr/local/bin"
+   ],
+   "files": {
+    "/etc/passwd": "-rw-rw-rw-",
+    "/etc/shadow": "-rw-r-----"
+   },
+   "history_hints": [],
+   "nfs_exports": [
+    "/srv/share *(rw,no_root_squash)"
+   ]
+  },
+  {
+   "host": "lab-db03",
+   "user": "dbadmin",
+   "kernel": "4.4.0",
+   "groups": [
+    "dbadmin"
+   ],
+   "suid": [
+    "/usr/bin/passwd",
+    "/usr/bin/sudo",
+    "/usr/bin/pkexec",
+    "/usr/bin/nmap"
+   ],
+   "sudo": [],
+   "capabilities": [
+    "/usr/bin/tar = cap_dac_read_search+ep"
+   ],
+   "cron": [
+    {
+     "file": "/etc/crontab",
+     "runs_as": "root",
+     "script": "/usr/sbin/logrotate",
+     "script_mode": "-rwxr-xr-x",
+     "script_owner": "root"
+    }
+   ],
+   "writable_path_dirs": [],
+   "files": {
+    "/etc/passwd": "-rw-r--r--",
+    "/etc/shadow": "-rw-r--r--"
+   },
+   "history_hints": [],
+   "nfs_exports": []
+  },
+  {
+   "host": "lab-hardened04",
+   "user": "appuser",
+   "kernel": "6.1.0",
+   "groups": [
+    "appuser"
+   ],
+   "suid": [
+    "/usr/bin/passwd",
+    "/usr/bin/sudo",
+    "/usr/bin/su",
+    "/usr/bin/mount"
+   ],
+   "sudo": [
+    "(root) NOPASSWD: /usr/bin/systemctl status app"
+   ],
+   "capabilities": [
+    "/usr/bin/ping = cap_net_raw+ep"
+   ],
+   "cron": [
+    {
+     "file": "/etc/cron.d/clean",
+     "runs_as": "root",
+     "script": "/usr/local/sbin/clean.sh",
+     "script_mode": "-rwxr-xr-x",
+     "script_owner": "root"
+    }
+   ],
+   "writable_path_dirs": [],
+   "files": {
+    "/etc/passwd": "-rw-r--r--",
+    "/etc/shadow": "-rw-r-----"
+   },
+   "history_hints": [],
+   "nfs_exports": []
+  }
+ ]
+}
