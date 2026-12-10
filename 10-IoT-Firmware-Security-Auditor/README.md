@@ -10,7 +10,7 @@ IoT devices ship with the same few mistakes again and again. Finding them in the
 
 ## CEH module
 
-Module 18 - IoT and OT Hacking (firmware analysis), also touches Module 06 - System Hacking (passwords) and Module 15 - SQL Injection / web app checks for the CGI part.
+Module 18 - IoT and OT Hacking (firmware analysis), also touches Module 06 - System Hacking (passwords) and Module 14 - Hacking Web Applications for the CGI part.
 
 ## Architecture
 
