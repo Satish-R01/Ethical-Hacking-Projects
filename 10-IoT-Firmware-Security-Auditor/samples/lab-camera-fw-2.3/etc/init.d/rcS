@@ -1,0 +1,4 @@
+#!/bin/sh
+# telnetd disabled in this build
+ftpd -w /srv &
+/usr/sbin/rtspd &

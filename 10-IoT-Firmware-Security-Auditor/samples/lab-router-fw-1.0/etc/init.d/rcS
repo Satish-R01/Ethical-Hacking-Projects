@@ -1,0 +1,4 @@
+#!/bin/sh
+/usr/sbin/telnetd -l /bin/login &
+/usr/sbin/upnpd &
+lighttpd -f /etc/lighttpd.conf

@@ -1,0 +1,18 @@
+# Lab sample values. Version ranges are simplified for teaching, check vendor advisories for real work.
+weak_passwords: [admin, password, 12345, "123456", root, default, toor, support, user, 1234, camera, letmein]
+risky_services: {telnetd: "cleartext remote shell", ftpd: "cleartext file transfer", tftpd: "unauthenticated file transfer", gdbserver: "debug server gives remote code execution", upnpd: "port forwarding by any LAN host"}
+debug_markers: [gdbserver, "adbd", "ttyS0::respawn:/bin/sh", "console::respawn:/bin/sh", "telnetd -l /bin/sh"]
+secret_patterns:
+  private_key: "-----BEGIN (RSA |EC )?PRIVATE KEY-----"
+  api_key: "(?i)(api[_-]?key|secret|token)\\s*[=:]\\s*['\"]?[A-Za-z0-9_\\-]{12,}"
+  wifi_psk: "(?i)(psk|wpa_passphrase)\\s*=\\s*\\S{6,}"
+  password_in_conf: "(?i)\\b(password|passwd|pwd)\\s*=\\s*[^\\s$]{3,}"
+vulnerable_components:
+  - {name: busybox, below: "1.30.0", issue: "multiple applet bugs, old shell and wget", cve_hint: "lab sample"}
+  - {name: openssl, below: "1.1.1", issue: "end of life, old TLS bugs", cve_hint: "lab sample"}
+  - {name: dnsmasq, below: "2.83", issue: "DNS cache and buffer bugs (DNSpooq class)", cve_hint: "lab sample"}
+  - {name: lighttpd, below: "1.4.60", issue: "old web server, request handling bugs", cve_hint: "lab sample"}
+  - {name: linux, below: "4.9.0", issue: "old kernel line without current fixes", cve_hint: "lab sample"}
+weak_tls: [SSLv2, SSLv3, TLSv1, TLSv1.0, TLSv1.1]
+severity_points: {critical: 25, high: 15, medium: 8, low: 3}
+grades: {A: 10, B: 30, C: 55, D: 80}   # max score for each grade, above D is F

@@ -1,0 +1,5 @@
+busybox 1.24.1
+openssl 1.0.2k
+dnsmasq 2.78
+lighttpd 1.4.45
+linux 3.10.14

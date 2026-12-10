@@ -1,0 +1,2 @@
+-rwxr-xr-x 1 root root /bin/busybox
+-rwxr-xr-x 1 root root /usr/sbin/update.sh
