@@ -1,0 +1,6 @@
+min_entropy_bits: 64          # estimated bits per token needed to be safe (OWASP suggests >= 64)
+min_length: 16
+max_session_hours: 12
+sequential_max_step: 1000     # tokens that grow by a small step are predictable
+required_flags: [Secure, HttpOnly, SameSite]
+weights: {predictable: 30, low_entropy: 25, fixation: 25, no_rotation_on_login: 0, flags: 10, long_life: 5, encoded_data: 15, url_token: 15, no_logout_invalidation: 15, no_binding: 10}

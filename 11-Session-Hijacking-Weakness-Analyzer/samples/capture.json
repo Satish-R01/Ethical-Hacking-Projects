@@ -1,0 +1,88 @@
+{
+  "note": "fake lab capture",
+  "apps": [
+    {
+      "name": "lab-shop",
+      "tokens": [
+        "100200",
+        "100207",
+        "100214",
+        "100221",
+        "100228",
+        "100235",
+        "100242",
+        "100249"
+      ],
+      "pre_login_token": "100193",
+      "post_login_token": "100193",
+      "cookie_flags": [],
+      "max_age_hours": 720,
+      "token_in_url": true,
+      "valid_after_logout": true,
+      "accepted_from_other_ip": true
+    },
+    {
+      "name": "lab-forum",
+      "tokens": [
+        "dXNlcjA6MTc2MDAwMDAwMA",
+        "dXNlcjE6MTc2MDAwMDA2MA",
+        "dXNlcjI6MTc2MDAwMDEyMA",
+        "dXNlcjM6MTc2MDAwMDE4MA",
+        "dXNlcjQ6MTc2MDAwMDI0MA"
+      ],
+      "pre_login_token": "x1",
+      "post_login_token": "x2",
+      "cookie_flags": [
+        "HttpOnly"
+      ],
+      "max_age_hours": 48,
+      "token_in_url": false,
+      "valid_after_logout": true,
+      "accepted_from_other_ip": true
+    },
+    {
+      "name": "lab-legacy",
+      "tokens": [
+        "e6471989",
+        "9ce8bffa",
+        "7b2d3d3a",
+        "7112074f",
+        "266c4d4c",
+        "c1e081cc"
+      ],
+      "pre_login_token": "a1",
+      "post_login_token": "a2",
+      "cookie_flags": [
+        "Secure"
+      ],
+      "max_age_hours": 24,
+      "token_in_url": false,
+      "valid_after_logout": false,
+      "accepted_from_other_ip": true
+    },
+    {
+      "name": "lab-bank",
+      "tokens": [
+        "eee65f53e9421ce50211670eae679f02",
+        "e8d28a79023c39c200661fccd268a29a",
+        "0d347301ef56e64dc3cd6089065c3146",
+        "e80a9c222670bbe4f4c54977656cf2d1",
+        "33187c8df95247f2866028de71159b42",
+        "b4ea410fb9102f29a422eb14ab2f2d0f",
+        "0cc022238daceee2092f073ff80b9465",
+        "aef7ac86d66c7a644fb12853ef86dcfa"
+      ],
+      "pre_login_token": "ea21818b904ce6087413e3b266f850f1",
+      "post_login_token": "578b5c72dc4ee60caea63367c29a80b2",
+      "cookie_flags": [
+        "Secure",
+        "HttpOnly",
+        "SameSite"
+      ],
+      "max_age_hours": 1,
+      "token_in_url": false,
+      "valid_after_logout": false,
+      "accepted_from_other_ip": false
+    }
+  ]
+}
