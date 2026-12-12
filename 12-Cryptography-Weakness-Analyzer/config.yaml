@@ -1,0 +1,17 @@
+wordlist: [password, "123456", admin, welcome1, letmein, qwerty, summer2026, "Passw0rd", dragon, iloveyou, monkey, football, "P@ssw0rd", changeme, lab-secret]
+min_rsa_bits: 2048
+weak_exponents: [3]
+bad_protocols: [SSLv2, SSLv3, TLSv1.0, TLSv1.1]
+bad_cipher_words: [RC4, 3DES, DES-CBC, EXPORT, "NULL", MD5, anon]
+block_size: 16
+min_ecb_repeats: 1
+weights:
+  CRY001: 65   # unsalted fast hash cracked
+  CRY002: 20   # unsalted fast hash (not cracked)
+  CRY003: 60   # ECB mode
+  CRY004: 65   # nonce reuse
+  CRY005: 35   # short RSA key
+  CRY006: 30   # weak exponent
+  CRY007: 60   # shared RSA prime
+  CRY008: 40   # bad protocol
+  CRY009: 35   # bad cipher

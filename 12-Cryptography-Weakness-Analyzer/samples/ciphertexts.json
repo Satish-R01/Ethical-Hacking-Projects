@@ -1,0 +1,12 @@
+[
+  {
+    "name": "legacy-export.bin",
+    "mode": "AES-ECB",
+    "hex": "000102030405060708090a0b0c0d0e0f1e5180f383a5dcf31ae239e5999f8e6b000102030405060708090a0b0c0d0e0f00000000000000000000000000000000"
+  },
+  {
+    "name": "backup-2026.bin",
+    "mode": "AES-CBC",
+    "hex": "c8928cd7bbc6c47dc0c596703d009d141c49d1197302d0e4af7dad5035654059faffed5bce60ffbe83a313b957168e894a497524e0a5b4b7934f06d9b55e5d76"
+  }
+]

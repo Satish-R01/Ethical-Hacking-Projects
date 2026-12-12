@@ -1,0 +1,27 @@
+[
+  {
+    "key_id": "k-payments",
+    "alg": "AES-GCM",
+    "nonce": "a1b2c3d4e5f60718293a4b5c"
+  },
+  {
+    "key_id": "k-payments",
+    "alg": "AES-GCM",
+    "nonce": "0f1e2d3c4b5a69788796a5b4"
+  },
+  {
+    "key_id": "k-payments",
+    "alg": "AES-GCM",
+    "nonce": "a1b2c3d4e5f60718293a4b5c"
+  },
+  {
+    "key_id": "k-logs",
+    "alg": "AES-CTR",
+    "nonce": "00112233445566778899aabbccddeeff"
+  },
+  {
+    "key_id": "k-logs",
+    "alg": "AES-CTR",
+    "nonce": "ffeeddccbbaa99887766554433221100"
+  }
+]

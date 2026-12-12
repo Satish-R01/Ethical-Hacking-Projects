@@ -1,0 +1,32 @@
+[
+  {
+    "user": "alice",
+    "algo": "md5",
+    "hash": "5f4dcc3b5aa765d61d8327deb882cf99"
+  },
+  {
+    "user": "bob",
+    "algo": "sha1",
+    "hash": "bd06b30440c46bab6994b71f5d2051072db1f65f"
+  },
+  {
+    "user": "carol",
+    "algo": "sha256",
+    "hash": "31a7e6f37cf28c2d57fa797ef78d4faf77ddd19f6698d7c3a0bbac4aa04a1841"
+  },
+  {
+    "user": "dave",
+    "algo": "md5",
+    "hash": "0d107d09f5bbe40cade3de5c71e9e9b7"
+  },
+  {
+    "user": "erin",
+    "algo": "bcrypt",
+    "hash": "$2b$12$LabSampleSaltLabSampleSOabcdefghijklmnopqrstuvwxyz01234"
+  },
+  {
+    "user": "svc_lab",
+    "algo": "sha256",
+    "hash": "057ba03d6c44104863dc7361fe4578965d1887360f90a0895882e58a6248fc86"
+  }
+]
