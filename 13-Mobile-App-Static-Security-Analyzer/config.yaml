@@ -1,0 +1,24 @@
+min_target_sdk: 30
+dangerous_permissions:
+  READ_SMS: 15
+  RECEIVE_SMS: 15
+  READ_CONTACTS: 8
+  RECORD_AUDIO: 8
+  READ_CALL_LOG: 10
+  ACCESS_FINE_LOCATION: 6
+  WRITE_EXTERNAL_STORAGE: 6
+dangerous_permission_cap: 30
+chain_bonus: 20
+weights:
+  MA01: 40
+  MA02: 25
+  MA03: 45
+  MA04: 40
+  MA05: 20
+  MA06: 60
+  MA07: 50
+  MA08: 45
+  MA09: 70
+  MA10: 50
+  MA11: 30
+  MA12: 25
